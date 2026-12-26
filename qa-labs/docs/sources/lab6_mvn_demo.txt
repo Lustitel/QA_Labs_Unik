@@ -1,0 +1,102 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------< ru.omsu.qa:lab4-6-java-autotests >------------------
+[INFO] Building QA Autotests - Labs 4-6 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ lab4-6-java-autotests ---
+[INFO] Deleting E:\����\TestingUniver\qa-labs\lab4-6-java-autotests\target
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ lab4-6-java-autotests ---
+[INFO] skip non existing resourceDirectory E:\����\TestingUniver\qa-labs\lab4-6-java-autotests\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ lab4-6-java-autotests ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ lab4-6-java-autotests ---
+[INFO] Copying 4 resources from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- resources:3.4.0:copy-resources (copy-allure-meta) @ lab4-6-java-autotests ---
+[INFO] Copying 2 resources from src\test\resources\allure-meta to target\allure-results
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ lab4-6-java-autotests ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 18 source files with javac [debug target 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.5.6:test (default-test) @ lab4-6-java-autotests ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+mvn : SLF4J(W): No SLF4J providers were found.
+At line:8 char:1
++ mvn clean test -Pallure-demo -B 2>&1 | Out-File -FilePath "E:\Уник\Te ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (SLF4J(W): No SLF4J providers were found.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+[INFO] Running Restful-Booker API � ������������ ������ �4 (��� 4 ��������)
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 23.02 s -- in Restful-Booker API � ������������ ������ �4 (��� 4 ��������)
+[INFO] Running ������������ �������� � ����������� � ���. 6 (������� 4)
+[ERROR] Tests run: 2, Failures: 1, Errors: 1, Skipped: 0, Time elapsed: 8.398 s <<< FAILURE! -- in ������������ �������� � ����������� � ���. 6 (������� 4)
+[ERROR] ru.omsu.qa.tests.ui.AllureDefectDemoTest.shouldFailWhenProductsTitleMismatch -- Time elapsed: 3.532 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: ��������� �������� �������� �� ������������� ���������� �������� 'Catalog' ==> expected: <Catalog> but was: <Products>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at ru.omsu.qa.tests.ui.AllureDefectDemoTest.shouldFailWhenProductsTitleMismatch(AllureDefectDemoTest.java:53)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+[ERROR] ru.omsu.qa.tests.ui.AllureDefectDemoTest.shouldBreakWhenPromoBannerNotFound -- Time elapsed: 4.839 s <<< ERROR!
+org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for visibility of element found by By.cssSelector: [data-test='promo-code-banner'], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"[data-test='promo-code-banner']"}.
+(tried for 2 seconds with 500 milliseconds interval)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.21.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\Artemiy\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54759}, goog:processID: 18620, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54759/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 07641c16ff8e6a59a06d75c5a743d5ff
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at ru.omsu.qa.tests.ui.AllureDefectDemoTest.waitForPromoBanner(AllureDefectDemoTest.java:83)
+	at ru.omsu.qa.tests.ui.AllureDefectDemoTest.shouldBreakWhenPromoBannerNotFound(AllureDefectDemoTest.java:70)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+[INFO] Running SauceDemo UI � ������������ ������ �5 (��� 4 ��������)
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 26.51 s -- in SauceDemo UI � ������������ ������ �5 (��� 4 ��������)
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   AllureDefectDemoTest.shouldFailWhenProductsTitleMismatch:53 ��������� �������� �������� �� ������������� ���������� �������� 'Catalog' ==> expected: <Catalog> but was: <Products>
+[ERROR] Errors: 
+[ERROR]   AllureDefectDemoTest.shouldBreakWhenPromoBannerNotFound:70->waitForPromoBanner:83 � Timeout Expected condition failed: waiting for visibility of element found by By.cssSelector: [data-test='promo-code-banner'], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"[data-test='promo-code-banner']"}.
+(tried for 2 seconds with 500 milliseconds interval)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.21.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\Artemiy\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54759}, goog:processID: 18620, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54759/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 07641c16ff8e6a59a06d75c5a743d5ff
+[INFO] 
+[ERROR] Tests run: 23, Failures: 1, Errors: 1, Skipped: 0
+[INFO] 
+[ERROR] There are test failures.
+
+See E:\����\TestingUniver\qa-labs\lab4-6-java-autotests\target\surefire-reports for the individual test results.
+See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:04 min
+[INFO] Finished at: 2026-12-24T19:23:14+06:00
+[INFO] ------------------------------------------------------------------------

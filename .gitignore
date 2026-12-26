@@ -1,0 +1,53 @@
+# Исключённые папки с заданиями, теорией и черновиками
+/Tasks/
+/Theory/
+/qa-labs-2/
+/Задания/
+
+# Отчёты docx и временные файлы Word
+*.docx
+~$*.docx
+
+# Сборка Java / Maven
+target/
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+
+# Allure-отчёты и результаты прогонов (конфиги allure.properties и allure-meta/ сохраняются)
+allure-results/
+allure-results-*/
+allure-report/
+allure-report-*/
+.allure/
+
+# JMeter: сгенерированные отчёты, дашборды и сырые результаты запусков
+qa-labs/lab7-jmeter/results/
+*.jtl
+*.log
+
+# Кэши и окружение Python
+qa-labs/docs/sources/_cache/
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Зависимости Node.js
+node_modules/
+
+# IDE и редакторы
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# Системные и временные файлы
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp

@@ -1,0 +1,54 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------< ru.omsu.qa:lab4-6-java-autotests >------------------
+[INFO] Building QA Autotests - Labs 4-6 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ lab4-6-java-autotests ---
+[INFO] skip non existing resourceDirectory E:\����\TestingUniver\qa-labs\lab4-6-java-autotests\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ lab4-6-java-autotests ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ lab4-6-java-autotests ---
+[INFO] Copying 4 resources from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- resources:3.4.0:copy-resources (copy-allure-meta) @ lab4-6-java-autotests ---
+[INFO] Copying 2 resources from src\test\resources\allure-meta to target\allure-results
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ lab4-6-java-autotests ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- surefire:3.5.6:test (default-test) @ lab4-6-java-autotests ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+mvn : SLF4J(W): No SLF4J providers were found.
+At line:18 char:1
++ mvn test "-Dtest=SmokeTagSuite" "-Dallure.results.directory=target/al ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (SLF4J(W): No SLF4J providers were found.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+[INFO] Running ru.omsu.qa.tests.suites.SmokeTagSuite
+[INFO] Running Restful-Booker API � ������������ ������ �4 (��� 4 ��������)
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 9.806 s -- in Restful-Booker API � ������������ ������ �4 (��� 4 ��������)
+[INFO] Running SauceDemo UI � ������������ ������ �5 (��� 4 ��������)
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.90 s -- in SauceDemo UI � ������������ ������ �5 (��� 4 ��������)
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 20.81 s -- in ru.omsu.qa.tests.suites.SmokeTagSuite
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  25.899 s
+[INFO] Finished at: 2026-12-24T19:23:44+06:00
+[INFO] ------------------------------------------------------------------------

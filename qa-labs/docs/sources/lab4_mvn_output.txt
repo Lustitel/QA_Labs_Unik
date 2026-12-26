@@ -1,0 +1,42 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------< ru.omsu.qa:lab4-6-java-autotests >------------------
+[INFO] Building QA Autotests - Labs 4-6 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ lab4-6-java-autotests ---
+[INFO] Deleting E:\Уник\TestingUniver\qa-labs\lab4-6-java-autotests\target
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ lab4-6-java-autotests ---
+[INFO] skip non existing resourceDirectory E:\Уник\TestingUniver\qa-labs\lab4-6-java-autotests\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ lab4-6-java-autotests ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ lab4-6-java-autotests ---
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ lab4-6-java-autotests ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 8 source files with javac [debug target 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.5.6:test (default-test) @ lab4-6-java-autotests ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running Restful-Booker API — Лабораторная работа №4 (Все 4 варианта)
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 20.06 s -- in Restful-Booker API — Лабораторная работа №4 (Все 4 варианта)
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  22.949 s
+[INFO] Finished at: 2026-12-24T19:04:20+06:00
+[INFO] ------------------------------------------------------------------------

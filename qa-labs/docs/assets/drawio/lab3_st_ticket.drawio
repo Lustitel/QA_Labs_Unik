@@ -1,0 +1,121 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="st_ticket" name="Авиабилет">
+    <mxGraphModel dx="1120" dy="360" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1120" pageHeight="360" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="st" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="15" y="116" width="22" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="avail" value="Доступен к продаже" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Calibri;fontSize=12;arcSize=18;" vertex="1" parent="1">
+          <mxGeometry x="135" y="104" width="135" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="booked" value="Забронирован&lt;br&gt;(таймер 30 мин)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Calibri;fontSize=12;arcSize=18;" vertex="1" parent="1">
+          <mxGeometry x="405" y="104" width="145" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="paid" value="Оплачен&lt;br&gt;(Выписан)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Calibri;fontSize=12;arcSize=18;" vertex="1" parent="1">
+          <mxGeometry x="675" y="104" width="120" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="used" value="Использован" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Calibri;fontSize=12;arcSize=18;" vertex="1" parent="1">
+          <mxGeometry x="900" y="104" width="110" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="unavail" value="Недоступен&lt;br&gt;(продажи закрыты)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Calibri;fontSize=12;arcSize=18;" vertex="1" parent="1">
+          <mxGeometry x="130" y="250" width="145" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="refund" value="Возвращён /&lt;br&gt;Аннулирован" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Calibri;fontSize=12;arcSize=18;" vertex="1" parent="1">
+          <mxGeometry x="670" y="250" width="130" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="en" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="1058" y="182" width="26" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="en_dot" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="en">
+          <mxGeometry x="6.0" y="6.0" width="14.0" height="14.0" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="Открытие продаж" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.0;endArrow=classic;endFill=1;endSize=6;fontColor=#000000;fontFamily=Calibri;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="st" target="avail">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint x="0" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" value="Мест нет /&lt;br&gt;рейс закрыт" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.0;endArrow=classic;endFill=1;endSize=6;fontColor=#000000;fontFamily=Calibri;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" edge="1" parent="1" source="st" target="unavail">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <Array as="points">
+              <mxPoint x="26" y="273" />
+            </Array>
+            <mxPoint x="0" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" value="Закрытие продаж&lt;br&gt;на рейс" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.0;endArrow=classic;endFill=1;endSize=6;fontColor=#000000;fontFamily=Calibri;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="avail" target="unavail">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="Бронирование&lt;br&gt;(таймер 30 мин)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.0;endArrow=classic;endFill=1;endSize=6;fontColor=#000000;fontFamily=Calibri;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="avail" target="booked">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint x="0" y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" value="Отмена брони пользователем" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.0;endArrow=classic;endFill=1;endSize=6;fontColor=#000000;fontFamily=Calibri;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=0.25;exitY=0;entryX=0.65;entryY=0;" edge="1" parent="1" source="booked" target="avail">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <Array as="points">
+              <mxPoint x="441" y="46" />
+              <mxPoint x="223" y="46" />
+            </Array>
+            <mxPoint x="0" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" value="Истечение 30 мин (таймаут)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.0;endArrow=classic;endFill=1;endSize=6;fontColor=#000000;fontFamily=Calibri;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=0.15;exitY=1;entryX=0.85;entryY=1;" edge="1" parent="1" source="booked" target="avail">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <Array as="points">
+              <mxPoint x="427" y="200" />
+              <mxPoint x="250" y="200" />
+            </Array>
+            <mxPoint x="0" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" value="Отказ оплаты&lt;br&gt;(повтор ≤ 30 мин)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.0;endArrow=classic;endFill=1;endSize=6;fontColor=#000000;fontFamily=Calibri;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=0.55;exitY=0;entryX=0.88;entryY=0;" edge="1" parent="1" source="booked" target="booked">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <Array as="points">
+              <mxPoint x="485" y="58" />
+              <mxPoint x="533" y="58" />
+            </Array>
+            <mxPoint x="2" y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" value="Успешная оплата&lt;br&gt;(≤ 30 мин)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.0;endArrow=classic;endFill=1;endSize=6;fontColor=#000000;fontFamily=Calibri;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="booked" target="paid">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" value="Посадка&lt;br&gt;на рейс" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.0;endArrow=classic;endFill=1;endSize=6;fontColor=#000000;fontFamily=Calibri;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="paid" target="used">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" value="Оформление&lt;br&gt;возврата" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.0;endArrow=classic;endFill=1;endSize=6;fontColor=#000000;fontFamily=Calibri;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="paid" target="refund">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" value="Перелёт&lt;br&gt;завершён" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.0;endArrow=classic;endFill=1;endSize=6;fontColor=#000000;fontFamily=Calibri;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0.5;entryY=0;" edge="1" parent="1" source="used" target="en">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <Array as="points">
+              <mxPoint x="1071" y="127" />
+            </Array>
+            <mxPoint x="0" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12" value="Возврат завершён" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.0;endArrow=classic;endFill=1;endSize=6;fontColor=#000000;fontFamily=Calibri;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="refund" target="en">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <Array as="points">
+              <mxPoint x="1030" y="273" />
+              <mxPoint x="1030" y="195" />
+            </Array>
+            <mxPoint x="0" y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e13" value="Завершение (продажи закрыты)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.0;endArrow=classic;endFill=1;endSize=6;fontColor=#000000;fontFamily=Calibri;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=1;" edge="1" parent="1" source="unavail" target="en">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <Array as="points">
+              <mxPoint x="203" y="330" />
+              <mxPoint x="1071" y="330" />
+            </Array>
+            <mxPoint x="0" y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

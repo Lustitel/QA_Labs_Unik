@@ -1,0 +1,109 @@
+node.exe : npm warn deprecated har-validator@5.1.5: this library is no longer supported
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Users\Artemiy\AppData\Roamin ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (npm warn deprec...onger supported:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+npm warn deprecated uuid@3.4.0: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  
+For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
+npm warn deprecated uuid@8.3.2: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  
+For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
+npm warn deprecated @faker-js/faker@5.5.3: Please update to a newer version.
+npm notice run npx
+npm notice run ^"newman^" run qa-labs/lab3-postman/restful-booker.postman_collection.json -e 
+qa-labs/lab3-postman/restful-booker.postman_environment.json --color off
+newman
+
+Restful Booker API — Lab 3 (All 4 Variants)
+
+→ [Var 3] GET /ping — Health Check
+  GET https://restful-booker.herokuapp.com/ping [201 Created, 743B, 745ms]
+  √  Status code is 201 Created
+  √  Response body confirms service is up ('Created')
+
+→ [Var 1] POST /auth — Create Token
+  POST https://restful-booker.herokuapp.com/auth [200 OK, 766B, 205ms]
+  √  Status code is 200 OK
+  √  Content-Type header is JSON
+  √  Response contains non-empty string token
+  ┌
+  │ 'Saved auth token to environment.'
+  └
+
+→ [Var 1] GET /booking — Get All Bookings
+  GET https://restful-booker.herokuapp.com/booking [200 OK, 63.28kB, 459ms]
+  √  Status code is 200 OK
+  √  Response is a non-empty array of booking IDs
+  ┌
+  │ 'Saved existing_booking_id:', 2
+  └
+
+→ [Var 1] GET /booking/{id} — Get Booking By ID
+  GET https://restful-booker.herokuapp.com/booking/2 [200 OK, 886B, 204ms]
+  √  Status code is 200 OK
+  √  Content-Type header is JSON
+  √  Response contains property 'firstname' and core fields
+
+→ [Var 2+3+4] POST /booking — Create Booking
+  ┌
+  │ 'Generated booking_firstname:', 'User_85867'
+  └
+  POST https://restful-booker.herokuapp.com/booking [200 OK, 950B, 212ms]
+  √  Status code is 200 OK
+  √  Response contains numeric bookingid
+  √  Created booking matches environment data (firstname, lastname, totalprice)
+  ┌
+  │ 'Saved created_booking_id:', 5097
+  └
+
+→ [Var 3] GET /booking/{created_id} — Verify Created Booking
+  GET https://restful-booker.herokuapp.com/booking/5097 [200 OK, 945B, 204ms]
+  √  Status code is 200 OK
+  √  Retrieved booking firstname matches created booking_firstname
+
+→ [Var 2] PUT /booking/{created_id} — Full Update Booking
+  PUT https://restful-booker.herokuapp.com/booking/5097 [200 OK, 945B, 204ms]
+  √  Status code is 200 OK
+  √  All booking fields are updated correctly
+
+→ [Var 2] PATCH /booking/{created_id} — Partial Update Booking
+  PATCH https://restful-booker.herokuapp.com/booking/5097 [200 OK, 950B, 203ms]
+  √  Status code is 200 OK
+  √  Firstname is partially updated to 'UpdatedName'
+  √  Other fields remain unchanged after PATCH
+
+→ [Var 4] DELETE /booking/{created_id} — Delete Booking
+  DELETE https://restful-booker.herokuapp.com/booking/5097 [201 Created, 771B, 204ms]
+  √  Status code is 201 Created (Restful-Booker DELETE contract)
+  √  Response body is 'Created'
+
+→ [Var 3] GET /booking/99999999 — Non-Existent Booking (404)
+  GET https://restful-booker.herokuapp.com/booking/99999999 [404 Not Found, 747B, 204ms]
+  √  Status code is 404 Not Found
+  √  Response body is 'Not Found'
+
+┌─────────────────────────┬─────────────────────┬────────────────────┐
+│                         │            executed │             failed │
+├─────────────────────────┼─────────────────────┼────────────────────┤
+│              iterations │                   1 │                  0 │
+├─────────────────────────┼─────────────────────┼────────────────────┤
+│                requests │                  10 │                  0 │
+├─────────────────────────┼─────────────────────┼────────────────────┤
+│            test-scripts │                  10 │                  0 │
+├─────────────────────────┼─────────────────────┼────────────────────┤
+│      prerequest-scripts │                   1 │                  0 │
+├─────────────────────────┼─────────────────────┼────────────────────┤
+│              assertions │                  24 │                  0 │
+├─────────────────────────┴─────────────────────┴────────────────────┤
+│ total run duration: 3.6s                                           │
+├────────────────────────────────────────────────────────────────────┤
+│ total data received: 63.47kB (approx)                              │
+├────────────────────────────────────────────────────────────────────┤
+│ average response time: 284ms [min: 203ms, max: 745ms, s.d.: 171ms] │
+└────────────────────────────────────────────────────────────────────┘
+npm notice
+npm notice New patch version of npm available! 12.2.2 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice

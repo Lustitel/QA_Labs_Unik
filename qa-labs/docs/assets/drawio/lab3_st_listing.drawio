@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="st_listing" name="Объявление">
+    <mxGraphModel dx="1160" dy="370" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1160" pageHeight="370" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="st" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="15" y="144" width="22" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="draft" value="Черновик" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Calibri;fontSize=12;arcSize=18;" vertex="1" parent="1">
+          <mxGeometry x="115" y="132" width="105" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="mod" value="На модерации" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Calibri;fontSize=12;arcSize=18;" vertex="1" parent="1">
+          <mxGeometry x="325" y="132" width="120" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="pub" value="Опубликовано&lt;br&gt;(Доступно)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Calibri;fontSize=12;arcSize=18;" vertex="1" parent="1">
+          <mxGeometry x="545" y="132" width="130" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="rent" value="В аренде&lt;br&gt;(Забронировано)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Calibri;fontSize=12;arcSize=18;" vertex="1" parent="1">
+          <mxGeometry x="775" y="132" width="125" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="arch" value="Снято с публикации&lt;br&gt;(Архив)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Calibri;fontSize=12;arcSize=18;" vertex="1" parent="1">
+          <mxGeometry x="538" y="16" width="145" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="rej" value="Отклонено&lt;br&gt;модерацией" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Calibri;fontSize=12;arcSize=18;" vertex="1" parent="1">
+          <mxGeometry x="215" y="252" width="125" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="del" value="Удалено" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Calibri;fontSize=12;arcSize=18;" vertex="1" parent="1">
+          <mxGeometry x="925" y="252" width="95" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="en" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="1105" y="262" width="26" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="en_dot" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="en">
+          <mxGeometry x="6.0" y="6.0" width="14.0" height="14.0" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="Создание" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.0;endArrow=classic;endFill=1;endSize=6;fontColor=#000000;fontFamily=Calibri;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="st" target="draft">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint x="0" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" value="Отправка&lt;br&gt;на модерацию" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.0;endArrow=classic;endFill=1;endSize=6;fontColor=#000000;fontFamily=Calibri;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="draft" target="mod">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="Отклонение&lt;br&gt;модератором" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.0;endArrow=classic;endFill=1;endSize=6;fontColor=#000000;fontFamily=Calibri;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.85;entryY=0;" edge="1" parent="1" source="mod" target="rej">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <Array as="points">
+              <mxPoint x="385" y="212" />
+              <mxPoint x="321" y="212" />
+            </Array>
+            <mxPoint x="26" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" value="Доработка&lt;br&gt;автором" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.0;endArrow=classic;endFill=1;endSize=6;fontColor=#000000;fontFamily=Calibri;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=0.25;exitY=0;entryX=0.72;entryY=1;" edge="1" parent="1" source="rej" target="draft">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <Array as="points">
+              <mxPoint x="246" y="212" />
+              <mxPoint x="191" y="212" />
+            </Array>
+            <mxPoint x="-26" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" value="Одобрение&lt;br&gt;модератором" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.0;endArrow=classic;endFill=1;endSize=6;fontColor=#000000;fontFamily=Calibri;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="mod" target="pub">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="Сдача&lt;br&gt;в аренду" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.0;endArrow=classic;endFill=1;endSize=6;fontColor=#000000;fontFamily=Calibri;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="pub" target="rent">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" value="Возврат вещи арендатором" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.0;endArrow=classic;endFill=1;endSize=6;fontColor=#000000;fontFamily=Calibri;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=1;" edge="1" parent="1" source="rent" target="pub">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <Array as="points">
+              <mxPoint x="837" y="216" />
+              <mxPoint x="610" y="216" />
+            </Array>
+            <mxPoint x="0" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" value="Снятие&lt;br&gt;с публикации" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.0;endArrow=classic;endFill=1;endSize=6;fontColor=#000000;fontFamily=Calibri;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=0.28;exitY=0;entryX=0.3;entryY=1;" edge="1" parent="1" source="pub" target="arch">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint x="-42" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" value="Восстановление&lt;br&gt;из архива" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.0;endArrow=classic;endFill=1;endSize=6;fontColor=#000000;fontFamily=Calibri;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=0.72;exitY=1;entryX=0.74;entryY=0;" edge="1" parent="1" source="arch" target="pub">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint x="48" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" value="Удаление черновика" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.0;endArrow=classic;endFill=1;endSize=6;fontColor=#000000;fontFamily=Calibri;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=0.35;exitY=1;entryX=0.5;entryY=1;" edge="1" parent="1" source="draft" target="del">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <Array as="points">
+              <mxPoint x="152" y="340" />
+              <mxPoint x="972" y="340" />
+            </Array>
+            <mxPoint x="0" y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e11" value="Удаление отклонённого объявления" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.0;endArrow=classic;endFill=1;endSize=6;fontColor=#000000;fontFamily=Calibri;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="rej" target="del">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint x="0" y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12" value="Удаление из архива" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.0;endArrow=classic;endFill=1;endSize=6;fontColor=#000000;fontFamily=Calibri;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0.5;entryY=0;" edge="1" parent="1" source="arch" target="del">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <Array as="points">
+              <mxPoint x="972" y="39" />
+            </Array>
+            <mxPoint x="0" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e13" value="Завершение" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.0;endArrow=classic;endFill=1;endSize=6;fontColor=#000000;fontFamily=Calibri;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="del" target="en">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint x="0" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
